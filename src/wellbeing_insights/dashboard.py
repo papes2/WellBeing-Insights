@@ -1,0 +1,71 @@
+"""Generate a self-contained HTML dashboard from survey data."""
+from __future__ import annotations
+
+import argparse
+import html
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+from .analysis import group_summary, load_survey, summarise
+
+
+def _chart(df, path: Path) -> None:
+    fig, ax = plt.subplots(figsize=(7, 3.6))
+    ax.hist(df["who5_scaled"], bins=range(0, 105, 10), color="#2f6f6a", edgecolor="white")
+    ax.axvline(50, color="#c0392b", linestyle="--", label="Screening flag (<50)")
+    ax.set_xlabel("WHO-5 scaled score (0-100)")
+    ax.set_ylabel("Respondents")
+    ax.set_title("Distribution of wellbeing scores")
+    ax.legend(frameon=False)
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)
+    plt.close(fig)
+
+
+def _table(frame) -> str:
+    return frame.to_html(index=False, na_rep="suppressed (n<5)", border=0, classes="data")
+
+
+def build(input_csv: str, output_html: str) -> Path:
+    df = load_survey(input_csv)
+    s = summarise(df)
+    out = Path(output_html)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    chart = out.with_name("who5_distribution.png")
+    _chart(df, chart)
+    body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Wellbeing Insights dashboard</title>
+<style>body{{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1c2b2a}}
+.cards{{display:flex;gap:1rem;flex-wrap:wrap}}.card{{background:#eef5f4;border-radius:12px;padding:1rem 1.25rem;min-width:160px}}
+.card b{{font-size:1.8rem;display:block}}table.data{{border-collapse:collapse;width:100%}}
+table.data th,table.data td{{padding:.45rem .6rem;border-bottom:1px solid #dde7e5;text-align:left}}</style></head>
+<body><h1>Staff Wellbeing Insights</h1>
+<p>Anonymised WHO-5 survey analysis. Scores below 50 are a screening flag for
+poor wellbeing, not a diagnosis. Groups with fewer than 5 respondents are suppressed.</p>
+<div class="cards">
+<div class="card"><b>{s['respondents']}</b>Respondents</div>
+<div class="card"><b>{s['mean_who5_scaled']}</b>Mean WHO-5 (0-100)</div>
+<div class="card"><b>{s['median_who5_scaled']}</b>Median WHO-5</div>
+<div class="card"><b>{s['pct_poor_wellbeing_flag']}%</b>Below screening flag</div>
+</div>
+<h2>Score distribution</h2><img src="{html.escape(chart.name)}" alt="Histogram of WHO-5 scores" style="max-width:100%">
+<h2>By team</h2>{_table(group_summary(df, 'team'))}
+<h2>By work mode</h2>{_table(group_summary(df, 'work_mode'))}
+</body></html>"""
+    out.write_text(body, encoding="utf-8")
+    return out
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description="Build a wellbeing dashboard")
+    p.add_argument("input_csv")
+    p.add_argument("--output", default="output/dashboard.html")
+    args = p.parse_args()
+    print(f"Dashboard written to {build(args.input_csv, args.output)}")
+
+
+if __name__ == "__main__":
+    main()
