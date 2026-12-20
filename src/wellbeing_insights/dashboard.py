@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from .analysis import group_summary, load_survey, summarise
+from .analysis import group_summary, load_survey, summarise, wave_trend
 
 
 def _chart(df, path: Path) -> None:
@@ -19,6 +19,31 @@ def _chart(df, path: Path) -> None:
     ax.set_xlabel("WHO-5 scaled score (0-100)")
     ax.set_ylabel("Respondents")
     ax.set_title("Distribution of wellbeing scores")
+    ax.legend(frameon=False)
+    fig.tight_layout()
+    fig.savefig(path, dpi=160)
+    plt.close(fig)
+
+
+def _trend_chart(trend, path: Path) -> None:
+    shown = trend[~trend["suppressed"]]
+    fig, ax = plt.subplots(figsize=(7, 3.6))
+    ax.errorbar(
+        shown["wave"].astype(str),
+        shown["mean_who5_scaled"],
+        yerr=[
+            shown["mean_who5_scaled"] - shown["mean_ci95_low"],
+            shown["mean_ci95_high"] - shown["mean_who5_scaled"],
+        ],
+        marker="o",
+        color="#2f6f6a",
+        capsize=4,
+        label="Mean WHO-5 (95% CI)",
+    )
+    ax.axhline(50, color="#c0392b", linestyle="--", label="Screening flag (<50)")
+    ax.set_ylim(0, 100)
+    ax.set_ylabel("Mean WHO-5 scaled score (0-100)")
+    ax.set_title("Wellbeing trend across survey waves")
     ax.legend(frameon=False)
     fig.tight_layout()
     fig.savefig(path, dpi=160)
@@ -36,6 +61,17 @@ def build(input_csv: str, output_html: str) -> Path:
     out.parent.mkdir(parents=True, exist_ok=True)
     chart = out.with_name("who5_distribution.png")
     _chart(df, chart)
+    trend_section = ""
+    if "wave" in df.columns and df["wave"].nunique() >= 2:
+        trend = wave_trend(df)
+        trend_chart = out.with_name("who5_trend.png")
+        _trend_chart(trend, trend_chart)
+        trend_section = f"""<h2>Trend across survey waves</h2>
+<p>Descriptive comparison of repeated cross-sections: differences can reflect
+who responded, not only changes in wellbeing. Error bars are approximate 95%
+confidence intervals for each wave mean.</p>
+<img src="{html.escape(trend_chart.name)}" alt="Line chart of mean WHO-5 by survey wave" style="max-width:100%">
+{_table(trend)}"""
     body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>Wellbeing Insights dashboard</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1c2b2a}}
@@ -47,13 +83,14 @@ table.data th,table.data td{{padding:.45rem .6rem;border-bottom:1px solid #dde7e
 poor wellbeing, not a diagnosis. Groups with fewer than 5 respondents are suppressed.</p>
 <div class="cards">
 <div class="card"><b>{s['respondents']}</b>Respondents</div>
-<div class="card"><b>{s['mean_who5_scaled']}</b>Mean WHO-5 (0-100)</div>
+<div class="card"><b>{s['mean_who5_scaled']}</b>Mean WHO-5 (0-100)<br><small>95% CI {s['mean_ci95_low']}–{s['mean_ci95_high']}</small></div>
 <div class="card"><b>{s['median_who5_scaled']}</b>Median WHO-5</div>
 <div class="card"><b>{s['pct_poor_wellbeing_flag']}%</b>Below screening flag</div>
 </div>
 <h2>Score distribution</h2><img src="{html.escape(chart.name)}" alt="Histogram of WHO-5 scores" style="max-width:100%">
 <h2>By team</h2>{_table(group_summary(df, 'team'))}
 <h2>By work mode</h2>{_table(group_summary(df, 'work_mode'))}
+{trend_section}
 </body></html>"""
     out.write_text(body, encoding="utf-8")
     return out

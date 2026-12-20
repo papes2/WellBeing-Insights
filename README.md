@@ -18,8 +18,12 @@ individual can be identified.
 - WHO-5 scoring (raw 0–25, scaled 0–100) with input validation
 - Screening flag for scores below 50 (a prompt for support, not a diagnosis)
 - Team and work-mode breakdowns with **small-group suppression (n < 5)**
-- Self-contained HTML dashboard with chart, generated in one command
-- Tested core analysis and GitHub Actions CI
+- Approximate 95% confidence intervals for headline and group means
+- Trend comparison across survey waves (descriptive, with CIs and
+  wave-on-wave change; not a causal estimate)
+- Self-contained HTML dashboard with charts, generated in one command
+- Tested core analysis (7 tests); a GitHub Actions workflow is included in
+  the repository files and takes effect once pushed with workflows permission
 
 ## Quick start
 
@@ -39,11 +43,16 @@ A CSV with one row per respondent:
 | `respondent_id` | Anonymous ID (never a name or email) |
 | `team` | Team or department |
 | `work_mode` | e.g. Hybrid, Remote, On-site |
+| `wave` | Optional survey wave label, in chronological order (e.g. `2026-Q1`) |
 | `who5_1` … `who5_5` | WHO-5 item scores, each 0–5 |
 
 `data/sample_survey.csv` contains **synthetic demo data** (240 invented
-respondents) so the project runs out of the box. No real survey responses
-are included.
+respondents across two invented waves, 120 per wave) so the project runs out
+of the box. No real survey responses are included, and the wave difference
+in the demo (61.5 → 59.7, with overlapping confidence intervals) illustrates
+the output format only — it is not a finding about any real workforce.
+
+![Mean WHO-5 by survey wave, synthetic demo data](docs/who5_trend.svg)
 
 ## Ethics and privacy
 
@@ -55,8 +64,8 @@ are included.
 
 ## Roadmap
 
-- [ ] Trend comparison across survey waves
-- [ ] Confidence intervals for group means
+- [x] Trend comparison across survey waves
+- [x] Confidence intervals for group means
 - [ ] Free-text theme summary (thematic analysis)
 - [ ] Export to PDF for leadership reports
 

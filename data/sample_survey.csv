@@ -1,241 +1,241 @@
-respondent_id,team,work_mode,who5_1,who5_2,who5_3,who5_4,who5_5
-R001,Programmes,Hybrid,3,3,3,3,2
-R002,Programmes,Remote,3,3,3,2,2
-R003,Research,Remote,4,3,3,4,2
-R004,Programmes,Remote,5,4,5,5,5
-R005,Programmes,Remote,3,2,3,3,4
-R006,Operations,Hybrid,1,2,2,2,2
-R007,People,On-site,3,3,2,2,3
-R008,Programmes,Hybrid,2,2,3,2,4
-R009,Research,Hybrid,1,2,2,3,3
-R010,Policy,Hybrid,5,4,3,3,3
-R011,Policy,Remote,4,3,3,2,2
-R012,Operations,On-site,5,3,4,4,4
-R013,People,On-site,3,1,4,1,2
-R014,Policy,Hybrid,2,2,3,3,3
-R015,People,On-site,1,1,1,1,1
-R016,Programmes,Hybrid,4,2,2,3,2
-R017,Operations,Hybrid,2,3,3,4,2
-R018,Programmes,Hybrid,4,4,4,4,1
-R019,Operations,On-site,4,3,4,4,3
-R020,Programmes,Remote,2,3,2,3,3
-R021,People,On-site,4,3,4,4,4
-R022,Policy,Hybrid,2,4,2,3,3
-R023,Policy,Hybrid,1,2,1,2,2
-R024,People,Hybrid,5,4,5,4,4
-R025,Policy,Hybrid,3,3,2,3,3
-R026,People,On-site,4,4,3,4,2
-R027,Policy,Remote,5,5,5,5,4
-R028,Policy,Remote,4,4,4,4,3
-R029,Research,Hybrid,2,2,1,1,1
-R030,Programmes,On-site,4,3,4,5,5
-R031,Operations,Remote,5,5,5,3,4
-R032,Programmes,On-site,5,5,5,4,4
-R033,Research,Remote,1,1,2,1,2
-R034,People,On-site,4,3,3,5,2
-R035,Operations,Remote,4,5,3,4,3
-R036,Programmes,Remote,3,2,2,4,4
-R037,Operations,Remote,3,4,3,4,3
-R038,Research,Hybrid,3,2,4,3,2
-R039,Research,Hybrid,4,4,4,4,3
-R040,Operations,On-site,2,3,3,4,4
-R041,People,Remote,4,3,4,5,4
-R042,Programmes,On-site,4,4,4,4,3
-R043,People,Hybrid,5,5,3,5,3
-R044,Research,Hybrid,2,4,3,4,2
-R045,Policy,Remote,3,4,2,3,4
-R046,People,Remote,4,3,3,3,3
-R047,Research,Hybrid,3,2,1,2,3
-R048,Policy,On-site,0,2,1,0,2
-R049,Programmes,On-site,4,4,3,4,4
-R050,Research,On-site,1,2,2,1,3
-R051,Policy,On-site,4,2,2,2,3
-R052,Programmes,On-site,3,2,4,2,2
-R053,Research,Remote,4,3,3,2,3
-R054,People,Remote,2,1,2,3,2
-R055,Operations,Hybrid,2,1,3,2,1
-R056,Programmes,Hybrid,3,4,3,3,2
-R057,People,Remote,2,3,3,2,2
-R058,People,Remote,5,3,3,2,3
-R059,Policy,On-site,4,3,4,3,5
-R060,Policy,Remote,2,2,5,3,4
-R061,Research,Remote,4,2,2,2,3
-R062,Operations,Remote,4,4,4,3,4
-R063,Operations,Remote,2,3,3,2,2
-R064,Policy,Hybrid,3,2,2,3,1
-R065,Programmes,On-site,4,3,5,4,3
-R066,Policy,On-site,3,4,5,3,5
-R067,Programmes,On-site,4,4,4,4,4
-R068,Operations,Remote,5,5,5,5,5
-R069,People,Remote,3,2,3,3,2
-R070,People,Hybrid,4,5,4,3,3
-R071,Programmes,Hybrid,4,4,4,4,4
-R072,Operations,Remote,3,2,3,4,2
-R073,Operations,Hybrid,3,3,4,4,3
-R074,People,On-site,1,2,3,1,3
-R075,Policy,Remote,3,3,4,3,3
-R076,Programmes,On-site,5,4,4,5,4
-R077,Research,Remote,4,2,3,2,3
-R078,Programmes,On-site,3,5,5,4,5
-R079,Research,Remote,3,3,3,3,4
-R080,Policy,Remote,3,4,4,4,4
-R081,Research,Hybrid,2,1,3,2,3
-R082,Programmes,Remote,3,2,2,2,2
-R083,Programmes,On-site,3,2,3,2,2
-R084,Research,Hybrid,4,2,3,4,3
-R085,People,Hybrid,3,3,4,3,3
-R086,Programmes,Remote,1,3,3,0,2
-R087,People,Remote,2,2,2,3,2
-R088,People,Hybrid,2,2,2,3,0
-R089,Policy,Remote,5,3,3,4,5
-R090,People,Hybrid,4,2,3,4,3
-R091,Policy,Remote,2,3,3,2,2
-R092,People,On-site,2,3,3,2,4
-R093,People,On-site,4,3,2,3,3
-R094,Programmes,On-site,4,3,4,4,4
-R095,Research,On-site,3,3,4,4,5
-R096,People,Hybrid,2,1,1,2,1
-R097,Research,On-site,4,4,3,4,3
-R098,Programmes,Remote,5,4,5,5,4
-R099,Operations,Remote,2,3,3,2,3
-R100,People,Remote,3,2,2,2,2
-R101,Programmes,Remote,3,3,2,3,3
-R102,Operations,Remote,3,2,4,2,2
-R103,Programmes,Hybrid,1,0,2,2,2
-R104,People,Remote,2,4,3,3,4
-R105,Policy,Remote,4,5,5,4,5
-R106,Operations,Hybrid,4,3,4,5,3
-R107,Research,On-site,4,1,4,2,3
-R108,Research,Remote,4,4,3,3,3
-R109,Programmes,Remote,2,1,2,2,3
-R110,Policy,On-site,4,4,4,3,2
-R111,Research,Hybrid,2,4,5,5,5
-R112,Operations,Hybrid,3,3,4,4,3
-R113,Programmes,Remote,1,0,2,0,0
-R114,Operations,On-site,4,5,4,3,4
-R115,People,Remote,2,3,3,4,3
-R116,Policy,Hybrid,4,4,4,4,4
-R117,Policy,On-site,4,3,3,4,4
-R118,People,Remote,2,2,2,2,2
-R119,Policy,On-site,4,5,5,4,5
-R120,Programmes,Remote,4,3,4,3,3
-R121,Programmes,On-site,0,0,2,0,0
-R122,Operations,On-site,2,5,3,4,2
-R123,Operations,On-site,3,3,4,3,2
-R124,Operations,Hybrid,5,5,4,5,4
-R125,Research,On-site,3,3,4,4,2
-R126,Research,On-site,2,3,4,4,2
-R127,Policy,On-site,3,4,4,4,4
-R128,Research,On-site,3,3,2,1,2
-R129,Programmes,Remote,3,1,3,1,2
-R130,Policy,Hybrid,3,5,4,4,3
-R131,Operations,Remote,5,4,5,5,5
-R132,Operations,Remote,2,2,0,1,2
-R133,Operations,Remote,1,1,1,2,3
-R134,Research,Hybrid,3,1,4,1,4
-R135,Programmes,Hybrid,3,4,4,2,3
-R136,Programmes,Hybrid,4,5,4,4,5
-R137,Research,Hybrid,1,2,3,2,1
-R138,Research,Hybrid,4,4,4,4,4
-R139,People,Remote,3,3,3,3,3
-R140,Programmes,Remote,3,2,2,2,3
-R141,Policy,On-site,1,2,1,0,1
-R142,Programmes,On-site,3,4,4,4,4
-R143,People,On-site,2,2,3,2,3
-R144,Research,Remote,1,2,2,2,2
-R145,Policy,Hybrid,3,2,2,2,4
-R146,People,On-site,4,2,4,3,4
-R147,Policy,On-site,4,4,4,5,3
-R148,Policy,Hybrid,4,4,4,3,4
-R149,Policy,On-site,3,3,3,3,4
-R150,Research,Hybrid,5,4,4,5,5
-R151,Programmes,On-site,5,3,4,5,4
-R152,Policy,Remote,3,3,3,3,2
-R153,People,Hybrid,3,2,1,2,3
-R154,Policy,Remote,5,4,3,3,3
-R155,Policy,On-site,4,3,3,3,4
-R156,Operations,Hybrid,3,2,4,4,3
-R157,Programmes,On-site,3,4,4,3,3
-R158,Policy,Hybrid,4,3,3,2,4
-R159,Research,Hybrid,3,2,3,2,3
-R160,Research,Hybrid,2,2,3,0,1
-R161,Research,Hybrid,3,2,3,4,3
-R162,Research,Remote,3,2,3,1,3
-R163,Programmes,Hybrid,2,3,2,3,3
-R164,Programmes,Remote,2,4,4,2,3
-R165,Research,Hybrid,1,1,1,1,4
-R166,People,Remote,2,1,1,2,2
-R167,People,On-site,3,2,3,2,1
-R168,Programmes,On-site,2,1,2,2,2
-R169,Research,On-site,4,2,4,2,4
-R170,Programmes,Hybrid,5,5,4,5,4
-R171,Research,Hybrid,3,1,3,2,2
-R172,Programmes,Hybrid,3,2,3,4,1
-R173,Policy,Hybrid,3,3,3,4,2
-R174,Programmes,Hybrid,0,1,2,2,0
-R175,Policy,Hybrid,2,2,3,3,3
-R176,Programmes,Hybrid,4,4,4,4,4
-R177,Programmes,Hybrid,1,1,1,2,2
-R178,Policy,Hybrid,3,2,4,4,3
-R179,Programmes,Remote,2,3,2,3,2
-R180,Programmes,Hybrid,3,2,3,4,2
-R181,Programmes,Hybrid,3,3,3,4,3
-R182,Operations,Remote,4,3,4,3,3
-R183,People,Remote,4,4,5,4,5
-R184,People,Remote,4,4,4,3,4
-R185,People,Hybrid,4,5,3,3,4
-R186,Research,Hybrid,4,2,3,3,3
-R187,Policy,On-site,3,2,4,3,3
-R188,Research,Hybrid,2,1,1,2,2
-R189,Programmes,On-site,2,2,2,1,4
-R190,Research,Remote,3,5,4,4,4
-R191,Programmes,On-site,2,4,3,3,3
-R192,Policy,On-site,3,3,4,2,2
-R193,Operations,Hybrid,3,3,3,3,2
-R194,Policy,Remote,2,3,4,3,4
-R195,Research,Hybrid,5,4,5,5,5
-R196,Operations,Remote,3,3,4,4,3
-R197,Policy,On-site,2,3,2,3,3
-R198,Policy,On-site,4,4,4,3,4
-R199,Programmes,Remote,3,2,3,3,1
-R200,Operations,Hybrid,5,3,3,2,2
-R201,Research,Remote,5,4,4,5,4
-R202,People,On-site,3,1,2,3,2
-R203,Operations,Remote,4,3,4,4,4
-R204,Programmes,Remote,1,2,2,1,1
-R205,Policy,Hybrid,0,2,2,2,2
-R206,Research,Remote,2,5,4,4,3
-R207,People,Hybrid,3,5,4,4,3
-R208,Programmes,Hybrid,3,3,3,3,3
-R209,Policy,On-site,3,2,5,3,2
-R210,Programmes,On-site,5,5,5,5,5
-R211,Programmes,Hybrid,1,2,2,3,1
-R212,Research,Hybrid,3,3,3,4,3
-R213,Programmes,On-site,4,3,3,3,4
-R214,Programmes,Hybrid,5,5,5,4,3
-R215,Programmes,Remote,3,4,3,2,3
-R216,Operations,On-site,3,4,2,3,2
-R217,Research,On-site,3,2,2,2,3
-R218,Research,On-site,5,3,5,4,5
-R219,Research,Remote,2,2,2,2,3
-R220,Research,Hybrid,3,5,3,4,2
-R221,Policy,On-site,2,2,3,3,3
-R222,Policy,Remote,3,2,2,2,3
-R223,Research,Hybrid,1,0,2,1,0
-R224,Programmes,Remote,3,2,3,3,3
-R225,Research,On-site,3,3,3,4,4
-R226,Operations,On-site,4,5,5,4,4
-R227,Programmes,Remote,3,2,3,2,3
-R228,Programmes,Remote,5,4,4,4,5
-R229,Programmes,Remote,2,3,2,2,1
-R230,Programmes,On-site,2,3,3,2,4
-R231,Policy,Hybrid,3,2,3,3,2
-R232,Policy,Hybrid,3,2,3,4,4
-R233,People,On-site,3,2,3,1,3
-R234,Operations,Remote,4,3,4,3,3
-R235,Research,On-site,3,3,5,4,3
-R236,Research,On-site,1,1,1,3,0
-R237,Research,Remote,5,3,4,5,3
-R238,Operations,Remote,5,3,5,5,2
-R239,Operations,Hybrid,5,5,5,5,4
-R240,Operations,Hybrid,3,3,3,4,4
+respondent_id,team,work_mode,wave,who5_1,who5_2,who5_3,who5_4,who5_5
+R001,Programmes,Hybrid,Wave 1,3,3,3,3,2
+R002,Programmes,Remote,Wave 1,3,3,3,2,2
+R003,Research,Remote,Wave 1,4,3,3,4,2
+R004,Programmes,Remote,Wave 1,5,4,5,5,5
+R005,Programmes,Remote,Wave 1,3,2,3,3,4
+R006,Operations,Hybrid,Wave 1,1,2,2,2,2
+R007,People,On-site,Wave 1,3,3,2,2,3
+R008,Programmes,Hybrid,Wave 1,2,2,3,2,4
+R009,Research,Hybrid,Wave 1,1,2,2,3,3
+R010,Policy,Hybrid,Wave 1,5,4,3,3,3
+R011,Policy,Remote,Wave 1,4,3,3,2,2
+R012,Operations,On-site,Wave 1,5,3,4,4,4
+R013,People,On-site,Wave 1,3,1,4,1,2
+R014,Policy,Hybrid,Wave 1,2,2,3,3,3
+R015,People,On-site,Wave 1,1,1,1,1,1
+R016,Programmes,Hybrid,Wave 1,4,2,2,3,2
+R017,Operations,Hybrid,Wave 1,2,3,3,4,2
+R018,Programmes,Hybrid,Wave 1,4,4,4,4,1
+R019,Operations,On-site,Wave 1,4,3,4,4,3
+R020,Programmes,Remote,Wave 1,2,3,2,3,3
+R021,People,On-site,Wave 1,4,3,4,4,4
+R022,Policy,Hybrid,Wave 1,2,4,2,3,3
+R023,Policy,Hybrid,Wave 1,1,2,1,2,2
+R024,People,Hybrid,Wave 1,5,4,5,4,4
+R025,Policy,Hybrid,Wave 1,3,3,2,3,3
+R026,People,On-site,Wave 1,4,4,3,4,2
+R027,Policy,Remote,Wave 1,5,5,5,5,4
+R028,Policy,Remote,Wave 1,4,4,4,4,3
+R029,Research,Hybrid,Wave 1,2,2,1,1,1
+R030,Programmes,On-site,Wave 1,4,3,4,5,5
+R031,Operations,Remote,Wave 1,5,5,5,3,4
+R032,Programmes,On-site,Wave 1,5,5,5,4,4
+R033,Research,Remote,Wave 1,1,1,2,1,2
+R034,People,On-site,Wave 1,4,3,3,5,2
+R035,Operations,Remote,Wave 1,4,5,3,4,3
+R036,Programmes,Remote,Wave 1,3,2,2,4,4
+R037,Operations,Remote,Wave 1,3,4,3,4,3
+R038,Research,Hybrid,Wave 1,3,2,4,3,2
+R039,Research,Hybrid,Wave 1,4,4,4,4,3
+R040,Operations,On-site,Wave 1,2,3,3,4,4
+R041,People,Remote,Wave 1,4,3,4,5,4
+R042,Programmes,On-site,Wave 1,4,4,4,4,3
+R043,People,Hybrid,Wave 1,5,5,3,5,3
+R044,Research,Hybrid,Wave 1,2,4,3,4,2
+R045,Policy,Remote,Wave 1,3,4,2,3,4
+R046,People,Remote,Wave 1,4,3,3,3,3
+R047,Research,Hybrid,Wave 1,3,2,1,2,3
+R048,Policy,On-site,Wave 1,0,2,1,0,2
+R049,Programmes,On-site,Wave 1,4,4,3,4,4
+R050,Research,On-site,Wave 1,1,2,2,1,3
+R051,Policy,On-site,Wave 1,4,2,2,2,3
+R052,Programmes,On-site,Wave 1,3,2,4,2,2
+R053,Research,Remote,Wave 1,4,3,3,2,3
+R054,People,Remote,Wave 1,2,1,2,3,2
+R055,Operations,Hybrid,Wave 1,2,1,3,2,1
+R056,Programmes,Hybrid,Wave 1,3,4,3,3,2
+R057,People,Remote,Wave 1,2,3,3,2,2
+R058,People,Remote,Wave 1,5,3,3,2,3
+R059,Policy,On-site,Wave 1,4,3,4,3,5
+R060,Policy,Remote,Wave 1,2,2,5,3,4
+R061,Research,Remote,Wave 1,4,2,2,2,3
+R062,Operations,Remote,Wave 1,4,4,4,3,4
+R063,Operations,Remote,Wave 1,2,3,3,2,2
+R064,Policy,Hybrid,Wave 1,3,2,2,3,1
+R065,Programmes,On-site,Wave 1,4,3,5,4,3
+R066,Policy,On-site,Wave 1,3,4,5,3,5
+R067,Programmes,On-site,Wave 1,4,4,4,4,4
+R068,Operations,Remote,Wave 1,5,5,5,5,5
+R069,People,Remote,Wave 1,3,2,3,3,2
+R070,People,Hybrid,Wave 1,4,5,4,3,3
+R071,Programmes,Hybrid,Wave 1,4,4,4,4,4
+R072,Operations,Remote,Wave 1,3,2,3,4,2
+R073,Operations,Hybrid,Wave 1,3,3,4,4,3
+R074,People,On-site,Wave 1,1,2,3,1,3
+R075,Policy,Remote,Wave 1,3,3,4,3,3
+R076,Programmes,On-site,Wave 1,5,4,4,5,4
+R077,Research,Remote,Wave 1,4,2,3,2,3
+R078,Programmes,On-site,Wave 1,3,5,5,4,5
+R079,Research,Remote,Wave 1,3,3,3,3,4
+R080,Policy,Remote,Wave 1,3,4,4,4,4
+R081,Research,Hybrid,Wave 1,2,1,3,2,3
+R082,Programmes,Remote,Wave 1,3,2,2,2,2
+R083,Programmes,On-site,Wave 1,3,2,3,2,2
+R084,Research,Hybrid,Wave 1,4,2,3,4,3
+R085,People,Hybrid,Wave 1,3,3,4,3,3
+R086,Programmes,Remote,Wave 1,1,3,3,0,2
+R087,People,Remote,Wave 1,2,2,2,3,2
+R088,People,Hybrid,Wave 1,2,2,2,3,0
+R089,Policy,Remote,Wave 1,5,3,3,4,5
+R090,People,Hybrid,Wave 1,4,2,3,4,3
+R091,Policy,Remote,Wave 1,2,3,3,2,2
+R092,People,On-site,Wave 1,2,3,3,2,4
+R093,People,On-site,Wave 1,4,3,2,3,3
+R094,Programmes,On-site,Wave 1,4,3,4,4,4
+R095,Research,On-site,Wave 1,3,3,4,4,5
+R096,People,Hybrid,Wave 1,2,1,1,2,1
+R097,Research,On-site,Wave 1,4,4,3,4,3
+R098,Programmes,Remote,Wave 1,5,4,5,5,4
+R099,Operations,Remote,Wave 1,2,3,3,2,3
+R100,People,Remote,Wave 1,3,2,2,2,2
+R101,Programmes,Remote,Wave 1,3,3,2,3,3
+R102,Operations,Remote,Wave 1,3,2,4,2,2
+R103,Programmes,Hybrid,Wave 1,1,0,2,2,2
+R104,People,Remote,Wave 1,2,4,3,3,4
+R105,Policy,Remote,Wave 1,4,5,5,4,5
+R106,Operations,Hybrid,Wave 1,4,3,4,5,3
+R107,Research,On-site,Wave 1,4,1,4,2,3
+R108,Research,Remote,Wave 1,4,4,3,3,3
+R109,Programmes,Remote,Wave 1,2,1,2,2,3
+R110,Policy,On-site,Wave 1,4,4,4,3,2
+R111,Research,Hybrid,Wave 1,2,4,5,5,5
+R112,Operations,Hybrid,Wave 1,3,3,4,4,3
+R113,Programmes,Remote,Wave 1,1,0,2,0,0
+R114,Operations,On-site,Wave 1,4,5,4,3,4
+R115,People,Remote,Wave 1,2,3,3,4,3
+R116,Policy,Hybrid,Wave 1,4,4,4,4,4
+R117,Policy,On-site,Wave 1,4,3,3,4,4
+R118,People,Remote,Wave 1,2,2,2,2,2
+R119,Policy,On-site,Wave 1,4,5,5,4,5
+R120,Programmes,Remote,Wave 1,4,3,4,3,3
+R121,Programmes,On-site,Wave 2,0,0,2,0,0
+R122,Operations,On-site,Wave 2,2,5,3,4,2
+R123,Operations,On-site,Wave 2,3,3,4,3,2
+R124,Operations,Hybrid,Wave 2,5,5,4,5,4
+R125,Research,On-site,Wave 2,3,3,4,4,2
+R126,Research,On-site,Wave 2,2,3,4,4,2
+R127,Policy,On-site,Wave 2,3,4,4,4,4
+R128,Research,On-site,Wave 2,3,3,2,1,2
+R129,Programmes,Remote,Wave 2,3,1,3,1,2
+R130,Policy,Hybrid,Wave 2,3,5,4,4,3
+R131,Operations,Remote,Wave 2,5,4,5,5,5
+R132,Operations,Remote,Wave 2,2,2,0,1,2
+R133,Operations,Remote,Wave 2,1,1,1,2,3
+R134,Research,Hybrid,Wave 2,3,1,4,1,4
+R135,Programmes,Hybrid,Wave 2,3,4,4,2,3
+R136,Programmes,Hybrid,Wave 2,4,5,4,4,5
+R137,Research,Hybrid,Wave 2,1,2,3,2,1
+R138,Research,Hybrid,Wave 2,4,4,4,4,4
+R139,People,Remote,Wave 2,3,3,3,3,3
+R140,Programmes,Remote,Wave 2,3,2,2,2,3
+R141,Policy,On-site,Wave 2,1,2,1,0,1
+R142,Programmes,On-site,Wave 2,3,4,4,4,4
+R143,People,On-site,Wave 2,2,2,3,2,3
+R144,Research,Remote,Wave 2,1,2,2,2,2
+R145,Policy,Hybrid,Wave 2,3,2,2,2,4
+R146,People,On-site,Wave 2,4,2,4,3,4
+R147,Policy,On-site,Wave 2,4,4,4,5,3
+R148,Policy,Hybrid,Wave 2,4,4,4,3,4
+R149,Policy,On-site,Wave 2,3,3,3,3,4
+R150,Research,Hybrid,Wave 2,5,4,4,5,5
+R151,Programmes,On-site,Wave 2,5,3,4,5,4
+R152,Policy,Remote,Wave 2,3,3,3,3,2
+R153,People,Hybrid,Wave 2,3,2,1,2,3
+R154,Policy,Remote,Wave 2,5,4,3,3,3
+R155,Policy,On-site,Wave 2,4,3,3,3,4
+R156,Operations,Hybrid,Wave 2,3,2,4,4,3
+R157,Programmes,On-site,Wave 2,3,4,4,3,3
+R158,Policy,Hybrid,Wave 2,4,3,3,2,4
+R159,Research,Hybrid,Wave 2,3,2,3,2,3
+R160,Research,Hybrid,Wave 2,2,2,3,0,1
+R161,Research,Hybrid,Wave 2,3,2,3,4,3
+R162,Research,Remote,Wave 2,3,2,3,1,3
+R163,Programmes,Hybrid,Wave 2,2,3,2,3,3
+R164,Programmes,Remote,Wave 2,2,4,4,2,3
+R165,Research,Hybrid,Wave 2,1,1,1,1,4
+R166,People,Remote,Wave 2,2,1,1,2,2
+R167,People,On-site,Wave 2,3,2,3,2,1
+R168,Programmes,On-site,Wave 2,2,1,2,2,2
+R169,Research,On-site,Wave 2,4,2,4,2,4
+R170,Programmes,Hybrid,Wave 2,5,5,4,5,4
+R171,Research,Hybrid,Wave 2,3,1,3,2,2
+R172,Programmes,Hybrid,Wave 2,3,2,3,4,1
+R173,Policy,Hybrid,Wave 2,3,3,3,4,2
+R174,Programmes,Hybrid,Wave 2,0,1,2,2,0
+R175,Policy,Hybrid,Wave 2,2,2,3,3,3
+R176,Programmes,Hybrid,Wave 2,4,4,4,4,4
+R177,Programmes,Hybrid,Wave 2,1,1,1,2,2
+R178,Policy,Hybrid,Wave 2,3,2,4,4,3
+R179,Programmes,Remote,Wave 2,2,3,2,3,2
+R180,Programmes,Hybrid,Wave 2,3,2,3,4,2
+R181,Programmes,Hybrid,Wave 2,3,3,3,4,3
+R182,Operations,Remote,Wave 2,4,3,4,3,3
+R183,People,Remote,Wave 2,4,4,5,4,5
+R184,People,Remote,Wave 2,4,4,4,3,4
+R185,People,Hybrid,Wave 2,4,5,3,3,4
+R186,Research,Hybrid,Wave 2,4,2,3,3,3
+R187,Policy,On-site,Wave 2,3,2,4,3,3
+R188,Research,Hybrid,Wave 2,2,1,1,2,2
+R189,Programmes,On-site,Wave 2,2,2,2,1,4
+R190,Research,Remote,Wave 2,3,5,4,4,4
+R191,Programmes,On-site,Wave 2,2,4,3,3,3
+R192,Policy,On-site,Wave 2,3,3,4,2,2
+R193,Operations,Hybrid,Wave 2,3,3,3,3,2
+R194,Policy,Remote,Wave 2,2,3,4,3,4
+R195,Research,Hybrid,Wave 2,5,4,5,5,5
+R196,Operations,Remote,Wave 2,3,3,4,4,3
+R197,Policy,On-site,Wave 2,2,3,2,3,3
+R198,Policy,On-site,Wave 2,4,4,4,3,4
+R199,Programmes,Remote,Wave 2,3,2,3,3,1
+R200,Operations,Hybrid,Wave 2,5,3,3,2,2
+R201,Research,Remote,Wave 2,5,4,4,5,4
+R202,People,On-site,Wave 2,3,1,2,3,2
+R203,Operations,Remote,Wave 2,4,3,4,4,4
+R204,Programmes,Remote,Wave 2,1,2,2,1,1
+R205,Policy,Hybrid,Wave 2,0,2,2,2,2
+R206,Research,Remote,Wave 2,2,5,4,4,3
+R207,People,Hybrid,Wave 2,3,5,4,4,3
+R208,Programmes,Hybrid,Wave 2,3,3,3,3,3
+R209,Policy,On-site,Wave 2,3,2,5,3,2
+R210,Programmes,On-site,Wave 2,5,5,5,5,5
+R211,Programmes,Hybrid,Wave 2,1,2,2,3,1
+R212,Research,Hybrid,Wave 2,3,3,3,4,3
+R213,Programmes,On-site,Wave 2,4,3,3,3,4
+R214,Programmes,Hybrid,Wave 2,5,5,5,4,3
+R215,Programmes,Remote,Wave 2,3,4,3,2,3
+R216,Operations,On-site,Wave 2,3,4,2,3,2
+R217,Research,On-site,Wave 2,3,2,2,2,3
+R218,Research,On-site,Wave 2,5,3,5,4,5
+R219,Research,Remote,Wave 2,2,2,2,2,3
+R220,Research,Hybrid,Wave 2,3,5,3,4,2
+R221,Policy,On-site,Wave 2,2,2,3,3,3
+R222,Policy,Remote,Wave 2,3,2,2,2,3
+R223,Research,Hybrid,Wave 2,1,0,2,1,0
+R224,Programmes,Remote,Wave 2,3,2,3,3,3
+R225,Research,On-site,Wave 2,3,3,3,4,4
+R226,Operations,On-site,Wave 2,4,5,5,4,4
+R227,Programmes,Remote,Wave 2,3,2,3,2,3
+R228,Programmes,Remote,Wave 2,5,4,4,4,5
+R229,Programmes,Remote,Wave 2,2,3,2,2,1
+R230,Programmes,On-site,Wave 2,2,3,3,2,4
+R231,Policy,Hybrid,Wave 2,3,2,3,3,2
+R232,Policy,Hybrid,Wave 2,3,2,3,4,4
+R233,People,On-site,Wave 2,3,2,3,1,3
+R234,Operations,Remote,Wave 2,4,3,4,3,3
+R235,Research,On-site,Wave 2,3,3,5,4,3
+R236,Research,On-site,Wave 2,1,1,1,3,0
+R237,Research,Remote,Wave 2,5,3,4,5,3
+R238,Operations,Remote,Wave 2,5,3,5,5,2
+R239,Operations,Hybrid,Wave 2,5,5,5,5,4
+R240,Operations,Hybrid,Wave 2,3,3,3,4,4
