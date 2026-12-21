@@ -21,8 +21,11 @@ individual can be identified.
 - Approximate 95% confidence intervals for headline and group means
 - Trend comparison across survey waves (descriptive, with CIs and
   wave-on-wave change; not a causal estimate)
+- Free-text theme summary from an optional `comments` column: transparent
+  keyword coding (multi-label), no verbatim comments shown, rare themes
+  suppressed — a first-pass triage aid, not sentiment analysis
 - Self-contained HTML dashboard with charts, generated in one command
-- Tested core analysis (7 tests); a GitHub Actions workflow is included in
+- Tested core analysis (10 tests); a GitHub Actions workflow is included in
   the repository files and takes effect once pushed with workflows permission
 
 ## Quick start
@@ -44,10 +47,12 @@ A CSV with one row per respondent:
 | `team` | Team or department |
 | `work_mode` | e.g. Hybrid, Remote, On-site |
 | `wave` | Optional survey wave label, in chronological order (e.g. `2026-Q1`) |
+| `comments` | Optional free-text comment (anonymised; never quoted in output) |
 | `who5_1` … `who5_5` | WHO-5 item scores, each 0–5 |
 
 `data/sample_survey.csv` contains **synthetic demo data** (240 invented
-respondents across two invented waves, 120 per wave) so the project runs out
+respondents across two invented waves, 120 per wave, with invented
+template comments for 170 of them) so the project runs out
 of the box. No real survey responses are included, and the wave difference
 in the demo (61.5 → 59.7, with overlapping confidence intervals) illustrates
 the output format only — it is not a finding about any real workforce.
@@ -57,7 +62,8 @@ the output format only — it is not a finding about any real workforce.
 ## Ethics and privacy
 
 - Only anonymised data should ever be loaded; keep identifiers out of the CSV.
-- Groups with fewer than 5 respondents are suppressed in every breakdown.
+- Groups with fewer than 5 respondents are suppressed in every breakdown,
+  including free-text themes; verbatim comments are never displayed.
 - WHO-5 is a wellbeing screen, not a clinical diagnosis. Results should
   inform supportive action and signposting, never individual performance
   management.
@@ -66,7 +72,7 @@ the output format only — it is not a finding about any real workforce.
 
 - [x] Trend comparison across survey waves
 - [x] Confidence intervals for group means
-- [ ] Free-text theme summary (thematic analysis)
+- [x] Free-text theme summary (keyword-coded thematic triage)
 - [ ] Export to PDF for leadership reports
 
 ## About

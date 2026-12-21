@@ -9,7 +9,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from .analysis import group_summary, load_survey, summarise, wave_trend
+from .analysis import group_summary, load_survey, summarise, theme_summary, wave_trend
 
 
 def _chart(df, path: Path) -> None:
@@ -72,6 +72,16 @@ who responded, not only changes in wellbeing. Error bars are approximate 95%
 confidence intervals for each wave mean.</p>
 <img src="{html.escape(trend_chart.name)}" alt="Line chart of mean WHO-5 by survey wave" style="max-width:100%">
 {_table(trend)}"""
+    theme_section = ""
+    if "comments" in df.columns and df["comments"].fillna("").astype(str).str.strip().ne("").any():
+        themes = theme_summary(df)
+        theme_section = f"""<h2>Free-text themes</h2>
+<p>Keyword-coded themes from optional comments (multi-label, so percentages
+of commenters need not sum to 100). This is a transparent first-pass triage
+aid, not a sentiment analysis: keyword matching misses negation and themes
+expressed in other words. No verbatim comments are shown, and themes
+mentioned by fewer than 5 respondents are suppressed.</p>
+{_table(themes)}"""
     body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>Wellbeing Insights dashboard</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1c2b2a}}
@@ -91,6 +101,7 @@ poor wellbeing, not a diagnosis. Groups with fewer than 5 respondents are suppre
 <h2>By team</h2>{_table(group_summary(df, 'team'))}
 <h2>By work mode</h2>{_table(group_summary(df, 'work_mode'))}
 {trend_section}
+{theme_section}
 </body></html>"""
     out.write_text(body, encoding="utf-8")
     return out

@@ -11,6 +11,7 @@ estimates and should be read alongside response rates and composition.
 from __future__ import annotations
 
 import math
+import re
 
 import pandas as pd
 
@@ -133,3 +134,103 @@ def wave_trend(df: pd.DataFrame, wave_col: str = "wave") -> pd.DataFrame:
     out.loc[small | small.shift(1, fill_value=False), change_cols] = pd.NA
     out["suppressed"] = small
     return out.round(1)
+
+
+# Transparent keyword dictionary for free-text theme coding. It is a
+# first-pass triage aid, not a substitute for reading comments properly:
+# keyword matching misses negation ("not stressed"), sarcasm and themes
+# expressed without these words, and it cannot judge sentiment. Edit the
+# dictionary to fit the survey's context, and report it alongside results.
+THEME_KEYWORDS: dict[str, list[str]] = {
+    "Workload & pace": [
+        "workload", "busy", "overtime", "deadline", "deadlines", "understaffed",
+        "too much work", "work pressure",
+    ],
+    "Manager support": ["manager", "managers", "supervisor", "line manager"],
+    "Flexibility & autonomy": [
+        "flexible", "flexibility", "autonomy", "work from home",
+        "hybrid working", "control over my",
+    ],
+    "Belonging & colleagues": [
+        "colleague", "colleagues", "belonging", "lonely", "isolated", "community",
+        "team spirit",
+    ],
+    "Recognition & fairness": [
+        "recognition", "recognised", "recognized", "appreciated",
+        "fairness", "unfair", "valued",
+    ],
+    "Development & progression": [
+        "training", "development", "promotion", "career", "learning",
+        "progression",
+    ],
+    "Pay & job security": [
+        "pay", "salary", "job security", "contract", "contracts", "insecure",
+    ],
+    "Health, sleep & energy": [
+        "sleep", "tired", "exhaustion", "burnout", "anxious", "anxiety",
+        "stress", "health",
+    ],
+    "Tools & processes": [
+        "software", "system", "systems", "process", "processes", "bureaucracy", "admin",
+        "paperwork",
+    ],
+}
+
+
+def _theme_pattern(keywords: list[str]) -> re.Pattern:
+    alternatives = "|".join(re.escape(k) for k in keywords)
+    return re.compile(rf"\b(?:{alternatives})\b", re.IGNORECASE)
+
+
+def theme_summary(
+    df: pd.DataFrame,
+    comment_col: str = "comments",
+    themes: dict[str, list[str]] | None = None,
+) -> pd.DataFrame:
+    """Keyword-coded theme counts for an optional free-text column.
+
+    Coding is multi-label: one comment can count towards several themes,
+    so percentages (of respondents who left a non-blank comment) need not
+    sum to 100. Themes mentioned by fewer than 5 respondents have their
+    percentage and mean WHO-5 suppressed, as in the group breakdowns.
+    Verbatim comments are never returned, so nothing quotable — and
+    potentially identifying — leaves this function. See THEME_KEYWORDS
+    for the limits of keyword coding.
+    """
+    if comment_col not in df.columns:
+        raise ValueError(f"Missing comment column: {comment_col!r}")
+    comments = df[comment_col].fillna("").astype(str)
+    has_comment = comments.str.strip() != ""
+    commenters = int(has_comment.sum())
+    columns = [
+        "theme",
+        "respondents_mentioning",
+        "pct_of_commenters",
+        "mean_who5_scaled",
+        "suppressed",
+    ]
+    if commenters == 0:
+        return pd.DataFrame(columns=columns)
+    rows = []
+    for theme, keywords in (themes or THEME_KEYWORDS).items():
+        mentioned = has_comment & comments.str.contains(
+            _theme_pattern(keywords), regex=True
+        )
+        n = int(mentioned.sum())
+        rows.append(
+            {
+                "theme": theme,
+                "respondents_mentioning": n,
+                "pct_of_commenters": n / commenters * 100,
+                "mean_who5_scaled": (
+                    float(df.loc[mentioned, "who5_scaled"].mean()) if n else math.nan
+                ),
+            }
+        )
+    out = pd.DataFrame(rows).sort_values(
+        ["respondents_mentioning", "theme"], ascending=[False, True]
+    ).reset_index(drop=True)
+    small = out["respondents_mentioning"] < MIN_GROUP_N
+    out.loc[small, ["pct_of_commenters", "mean_who5_scaled"]] = pd.NA
+    out["suppressed"] = small
+    return out[columns].round(1)

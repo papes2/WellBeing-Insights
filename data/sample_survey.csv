@@ -1,241 +1,241 @@
-respondent_id,team,work_mode,wave,who5_1,who5_2,who5_3,who5_4,who5_5
-R001,Programmes,Hybrid,Wave 1,3,3,3,3,2
-R002,Programmes,Remote,Wave 1,3,3,3,2,2
-R003,Research,Remote,Wave 1,4,3,3,4,2
-R004,Programmes,Remote,Wave 1,5,4,5,5,5
-R005,Programmes,Remote,Wave 1,3,2,3,3,4
-R006,Operations,Hybrid,Wave 1,1,2,2,2,2
-R007,People,On-site,Wave 1,3,3,2,2,3
-R008,Programmes,Hybrid,Wave 1,2,2,3,2,4
-R009,Research,Hybrid,Wave 1,1,2,2,3,3
-R010,Policy,Hybrid,Wave 1,5,4,3,3,3
-R011,Policy,Remote,Wave 1,4,3,3,2,2
-R012,Operations,On-site,Wave 1,5,3,4,4,4
-R013,People,On-site,Wave 1,3,1,4,1,2
-R014,Policy,Hybrid,Wave 1,2,2,3,3,3
-R015,People,On-site,Wave 1,1,1,1,1,1
-R016,Programmes,Hybrid,Wave 1,4,2,2,3,2
-R017,Operations,Hybrid,Wave 1,2,3,3,4,2
-R018,Programmes,Hybrid,Wave 1,4,4,4,4,1
-R019,Operations,On-site,Wave 1,4,3,4,4,3
-R020,Programmes,Remote,Wave 1,2,3,2,3,3
-R021,People,On-site,Wave 1,4,3,4,4,4
-R022,Policy,Hybrid,Wave 1,2,4,2,3,3
-R023,Policy,Hybrid,Wave 1,1,2,1,2,2
-R024,People,Hybrid,Wave 1,5,4,5,4,4
-R025,Policy,Hybrid,Wave 1,3,3,2,3,3
-R026,People,On-site,Wave 1,4,4,3,4,2
-R027,Policy,Remote,Wave 1,5,5,5,5,4
-R028,Policy,Remote,Wave 1,4,4,4,4,3
-R029,Research,Hybrid,Wave 1,2,2,1,1,1
-R030,Programmes,On-site,Wave 1,4,3,4,5,5
-R031,Operations,Remote,Wave 1,5,5,5,3,4
-R032,Programmes,On-site,Wave 1,5,5,5,4,4
-R033,Research,Remote,Wave 1,1,1,2,1,2
-R034,People,On-site,Wave 1,4,3,3,5,2
-R035,Operations,Remote,Wave 1,4,5,3,4,3
-R036,Programmes,Remote,Wave 1,3,2,2,4,4
-R037,Operations,Remote,Wave 1,3,4,3,4,3
-R038,Research,Hybrid,Wave 1,3,2,4,3,2
-R039,Research,Hybrid,Wave 1,4,4,4,4,3
-R040,Operations,On-site,Wave 1,2,3,3,4,4
-R041,People,Remote,Wave 1,4,3,4,5,4
-R042,Programmes,On-site,Wave 1,4,4,4,4,3
-R043,People,Hybrid,Wave 1,5,5,3,5,3
-R044,Research,Hybrid,Wave 1,2,4,3,4,2
-R045,Policy,Remote,Wave 1,3,4,2,3,4
-R046,People,Remote,Wave 1,4,3,3,3,3
-R047,Research,Hybrid,Wave 1,3,2,1,2,3
-R048,Policy,On-site,Wave 1,0,2,1,0,2
-R049,Programmes,On-site,Wave 1,4,4,3,4,4
-R050,Research,On-site,Wave 1,1,2,2,1,3
-R051,Policy,On-site,Wave 1,4,2,2,2,3
-R052,Programmes,On-site,Wave 1,3,2,4,2,2
-R053,Research,Remote,Wave 1,4,3,3,2,3
-R054,People,Remote,Wave 1,2,1,2,3,2
-R055,Operations,Hybrid,Wave 1,2,1,3,2,1
-R056,Programmes,Hybrid,Wave 1,3,4,3,3,2
-R057,People,Remote,Wave 1,2,3,3,2,2
-R058,People,Remote,Wave 1,5,3,3,2,3
-R059,Policy,On-site,Wave 1,4,3,4,3,5
-R060,Policy,Remote,Wave 1,2,2,5,3,4
-R061,Research,Remote,Wave 1,4,2,2,2,3
-R062,Operations,Remote,Wave 1,4,4,4,3,4
-R063,Operations,Remote,Wave 1,2,3,3,2,2
-R064,Policy,Hybrid,Wave 1,3,2,2,3,1
-R065,Programmes,On-site,Wave 1,4,3,5,4,3
-R066,Policy,On-site,Wave 1,3,4,5,3,5
-R067,Programmes,On-site,Wave 1,4,4,4,4,4
-R068,Operations,Remote,Wave 1,5,5,5,5,5
-R069,People,Remote,Wave 1,3,2,3,3,2
-R070,People,Hybrid,Wave 1,4,5,4,3,3
-R071,Programmes,Hybrid,Wave 1,4,4,4,4,4
-R072,Operations,Remote,Wave 1,3,2,3,4,2
-R073,Operations,Hybrid,Wave 1,3,3,4,4,3
-R074,People,On-site,Wave 1,1,2,3,1,3
-R075,Policy,Remote,Wave 1,3,3,4,3,3
-R076,Programmes,On-site,Wave 1,5,4,4,5,4
-R077,Research,Remote,Wave 1,4,2,3,2,3
-R078,Programmes,On-site,Wave 1,3,5,5,4,5
-R079,Research,Remote,Wave 1,3,3,3,3,4
-R080,Policy,Remote,Wave 1,3,4,4,4,4
-R081,Research,Hybrid,Wave 1,2,1,3,2,3
-R082,Programmes,Remote,Wave 1,3,2,2,2,2
-R083,Programmes,On-site,Wave 1,3,2,3,2,2
-R084,Research,Hybrid,Wave 1,4,2,3,4,3
-R085,People,Hybrid,Wave 1,3,3,4,3,3
-R086,Programmes,Remote,Wave 1,1,3,3,0,2
-R087,People,Remote,Wave 1,2,2,2,3,2
-R088,People,Hybrid,Wave 1,2,2,2,3,0
-R089,Policy,Remote,Wave 1,5,3,3,4,5
-R090,People,Hybrid,Wave 1,4,2,3,4,3
-R091,Policy,Remote,Wave 1,2,3,3,2,2
-R092,People,On-site,Wave 1,2,3,3,2,4
-R093,People,On-site,Wave 1,4,3,2,3,3
-R094,Programmes,On-site,Wave 1,4,3,4,4,4
-R095,Research,On-site,Wave 1,3,3,4,4,5
-R096,People,Hybrid,Wave 1,2,1,1,2,1
-R097,Research,On-site,Wave 1,4,4,3,4,3
-R098,Programmes,Remote,Wave 1,5,4,5,5,4
-R099,Operations,Remote,Wave 1,2,3,3,2,3
-R100,People,Remote,Wave 1,3,2,2,2,2
-R101,Programmes,Remote,Wave 1,3,3,2,3,3
-R102,Operations,Remote,Wave 1,3,2,4,2,2
-R103,Programmes,Hybrid,Wave 1,1,0,2,2,2
-R104,People,Remote,Wave 1,2,4,3,3,4
-R105,Policy,Remote,Wave 1,4,5,5,4,5
-R106,Operations,Hybrid,Wave 1,4,3,4,5,3
-R107,Research,On-site,Wave 1,4,1,4,2,3
-R108,Research,Remote,Wave 1,4,4,3,3,3
-R109,Programmes,Remote,Wave 1,2,1,2,2,3
-R110,Policy,On-site,Wave 1,4,4,4,3,2
-R111,Research,Hybrid,Wave 1,2,4,5,5,5
-R112,Operations,Hybrid,Wave 1,3,3,4,4,3
-R113,Programmes,Remote,Wave 1,1,0,2,0,0
-R114,Operations,On-site,Wave 1,4,5,4,3,4
-R115,People,Remote,Wave 1,2,3,3,4,3
-R116,Policy,Hybrid,Wave 1,4,4,4,4,4
-R117,Policy,On-site,Wave 1,4,3,3,4,4
-R118,People,Remote,Wave 1,2,2,2,2,2
-R119,Policy,On-site,Wave 1,4,5,5,4,5
-R120,Programmes,Remote,Wave 1,4,3,4,3,3
-R121,Programmes,On-site,Wave 2,0,0,2,0,0
-R122,Operations,On-site,Wave 2,2,5,3,4,2
-R123,Operations,On-site,Wave 2,3,3,4,3,2
-R124,Operations,Hybrid,Wave 2,5,5,4,5,4
-R125,Research,On-site,Wave 2,3,3,4,4,2
-R126,Research,On-site,Wave 2,2,3,4,4,2
-R127,Policy,On-site,Wave 2,3,4,4,4,4
-R128,Research,On-site,Wave 2,3,3,2,1,2
-R129,Programmes,Remote,Wave 2,3,1,3,1,2
-R130,Policy,Hybrid,Wave 2,3,5,4,4,3
-R131,Operations,Remote,Wave 2,5,4,5,5,5
-R132,Operations,Remote,Wave 2,2,2,0,1,2
-R133,Operations,Remote,Wave 2,1,1,1,2,3
-R134,Research,Hybrid,Wave 2,3,1,4,1,4
-R135,Programmes,Hybrid,Wave 2,3,4,4,2,3
-R136,Programmes,Hybrid,Wave 2,4,5,4,4,5
-R137,Research,Hybrid,Wave 2,1,2,3,2,1
-R138,Research,Hybrid,Wave 2,4,4,4,4,4
-R139,People,Remote,Wave 2,3,3,3,3,3
-R140,Programmes,Remote,Wave 2,3,2,2,2,3
-R141,Policy,On-site,Wave 2,1,2,1,0,1
-R142,Programmes,On-site,Wave 2,3,4,4,4,4
-R143,People,On-site,Wave 2,2,2,3,2,3
-R144,Research,Remote,Wave 2,1,2,2,2,2
-R145,Policy,Hybrid,Wave 2,3,2,2,2,4
-R146,People,On-site,Wave 2,4,2,4,3,4
-R147,Policy,On-site,Wave 2,4,4,4,5,3
-R148,Policy,Hybrid,Wave 2,4,4,4,3,4
-R149,Policy,On-site,Wave 2,3,3,3,3,4
-R150,Research,Hybrid,Wave 2,5,4,4,5,5
-R151,Programmes,On-site,Wave 2,5,3,4,5,4
-R152,Policy,Remote,Wave 2,3,3,3,3,2
-R153,People,Hybrid,Wave 2,3,2,1,2,3
-R154,Policy,Remote,Wave 2,5,4,3,3,3
-R155,Policy,On-site,Wave 2,4,3,3,3,4
-R156,Operations,Hybrid,Wave 2,3,2,4,4,3
-R157,Programmes,On-site,Wave 2,3,4,4,3,3
-R158,Policy,Hybrid,Wave 2,4,3,3,2,4
-R159,Research,Hybrid,Wave 2,3,2,3,2,3
-R160,Research,Hybrid,Wave 2,2,2,3,0,1
-R161,Research,Hybrid,Wave 2,3,2,3,4,3
-R162,Research,Remote,Wave 2,3,2,3,1,3
-R163,Programmes,Hybrid,Wave 2,2,3,2,3,3
-R164,Programmes,Remote,Wave 2,2,4,4,2,3
-R165,Research,Hybrid,Wave 2,1,1,1,1,4
-R166,People,Remote,Wave 2,2,1,1,2,2
-R167,People,On-site,Wave 2,3,2,3,2,1
-R168,Programmes,On-site,Wave 2,2,1,2,2,2
-R169,Research,On-site,Wave 2,4,2,4,2,4
-R170,Programmes,Hybrid,Wave 2,5,5,4,5,4
-R171,Research,Hybrid,Wave 2,3,1,3,2,2
-R172,Programmes,Hybrid,Wave 2,3,2,3,4,1
-R173,Policy,Hybrid,Wave 2,3,3,3,4,2
-R174,Programmes,Hybrid,Wave 2,0,1,2,2,0
-R175,Policy,Hybrid,Wave 2,2,2,3,3,3
-R176,Programmes,Hybrid,Wave 2,4,4,4,4,4
-R177,Programmes,Hybrid,Wave 2,1,1,1,2,2
-R178,Policy,Hybrid,Wave 2,3,2,4,4,3
-R179,Programmes,Remote,Wave 2,2,3,2,3,2
-R180,Programmes,Hybrid,Wave 2,3,2,3,4,2
-R181,Programmes,Hybrid,Wave 2,3,3,3,4,3
-R182,Operations,Remote,Wave 2,4,3,4,3,3
-R183,People,Remote,Wave 2,4,4,5,4,5
-R184,People,Remote,Wave 2,4,4,4,3,4
-R185,People,Hybrid,Wave 2,4,5,3,3,4
-R186,Research,Hybrid,Wave 2,4,2,3,3,3
-R187,Policy,On-site,Wave 2,3,2,4,3,3
-R188,Research,Hybrid,Wave 2,2,1,1,2,2
-R189,Programmes,On-site,Wave 2,2,2,2,1,4
-R190,Research,Remote,Wave 2,3,5,4,4,4
-R191,Programmes,On-site,Wave 2,2,4,3,3,3
-R192,Policy,On-site,Wave 2,3,3,4,2,2
-R193,Operations,Hybrid,Wave 2,3,3,3,3,2
-R194,Policy,Remote,Wave 2,2,3,4,3,4
-R195,Research,Hybrid,Wave 2,5,4,5,5,5
-R196,Operations,Remote,Wave 2,3,3,4,4,3
-R197,Policy,On-site,Wave 2,2,3,2,3,3
-R198,Policy,On-site,Wave 2,4,4,4,3,4
-R199,Programmes,Remote,Wave 2,3,2,3,3,1
-R200,Operations,Hybrid,Wave 2,5,3,3,2,2
-R201,Research,Remote,Wave 2,5,4,4,5,4
-R202,People,On-site,Wave 2,3,1,2,3,2
-R203,Operations,Remote,Wave 2,4,3,4,4,4
-R204,Programmes,Remote,Wave 2,1,2,2,1,1
-R205,Policy,Hybrid,Wave 2,0,2,2,2,2
-R206,Research,Remote,Wave 2,2,5,4,4,3
-R207,People,Hybrid,Wave 2,3,5,4,4,3
-R208,Programmes,Hybrid,Wave 2,3,3,3,3,3
-R209,Policy,On-site,Wave 2,3,2,5,3,2
-R210,Programmes,On-site,Wave 2,5,5,5,5,5
-R211,Programmes,Hybrid,Wave 2,1,2,2,3,1
-R212,Research,Hybrid,Wave 2,3,3,3,4,3
-R213,Programmes,On-site,Wave 2,4,3,3,3,4
-R214,Programmes,Hybrid,Wave 2,5,5,5,4,3
-R215,Programmes,Remote,Wave 2,3,4,3,2,3
-R216,Operations,On-site,Wave 2,3,4,2,3,2
-R217,Research,On-site,Wave 2,3,2,2,2,3
-R218,Research,On-site,Wave 2,5,3,5,4,5
-R219,Research,Remote,Wave 2,2,2,2,2,3
-R220,Research,Hybrid,Wave 2,3,5,3,4,2
-R221,Policy,On-site,Wave 2,2,2,3,3,3
-R222,Policy,Remote,Wave 2,3,2,2,2,3
-R223,Research,Hybrid,Wave 2,1,0,2,1,0
-R224,Programmes,Remote,Wave 2,3,2,3,3,3
-R225,Research,On-site,Wave 2,3,3,3,4,4
-R226,Operations,On-site,Wave 2,4,5,5,4,4
-R227,Programmes,Remote,Wave 2,3,2,3,2,3
-R228,Programmes,Remote,Wave 2,5,4,4,4,5
-R229,Programmes,Remote,Wave 2,2,3,2,2,1
-R230,Programmes,On-site,Wave 2,2,3,3,2,4
-R231,Policy,Hybrid,Wave 2,3,2,3,3,2
-R232,Policy,Hybrid,Wave 2,3,2,3,4,4
-R233,People,On-site,Wave 2,3,2,3,1,3
-R234,Operations,Remote,Wave 2,4,3,4,3,3
-R235,Research,On-site,Wave 2,3,3,5,4,3
-R236,Research,On-site,Wave 2,1,1,1,3,0
-R237,Research,Remote,Wave 2,5,3,4,5,3
-R238,Operations,Remote,Wave 2,5,3,5,5,2
-R239,Operations,Hybrid,Wave 2,5,5,5,5,4
-R240,Operations,Hybrid,Wave 2,3,3,3,4,4
+respondent_id,team,work_mode,wave,who5_1,who5_2,who5_3,who5_4,who5_5,comments
+R001,Programmes,Hybrid,Wave 1,3,3,3,3,2,
+R002,Programmes,Remote,Wave 1,3,3,3,2,2,
+R003,Research,Remote,Wave 1,4,3,3,4,2,Our software is slow and clunky. Workload has been heavy this quarter
+R004,Programmes,Remote,Wave 1,5,4,5,5,5,
+R005,Programmes,Remote,Wave 1,3,2,3,3,4,My manager checks in regularly
+R006,Operations,Hybrid,Wave 1,1,2,2,2,2,
+R007,People,On-site,Wave 1,3,3,2,2,3,I want clearer career progression. Flexible hours help a lot
+R008,Programmes,Hybrid,Wave 1,2,2,3,2,4,Colleagues look out for each other. Learning time is hard to protect
+R009,Research,Hybrid,Wave 1,1,2,2,3,3,My manager checks in regularly
+R010,Policy,Hybrid,Wave 1,5,4,3,3,3,
+R011,Policy,Remote,Wave 1,4,3,3,2,2,Training opportunities are limited. Too much work and constant deadline pressure
+R012,Operations,On-site,Wave 1,5,3,4,4,4,I feel valued by my team lead
+R013,People,On-site,Wave 1,3,1,4,1,2,
+R014,Policy,Hybrid,Wave 1,2,2,3,3,3,
+R015,People,On-site,Wave 1,1,1,1,1,1,Stress builds up by Friday
+R016,Programmes,Hybrid,Wave 1,4,2,2,3,2,Learning time is hard to protect. Supervisor support has improved
+R017,Operations,Hybrid,Wave 1,2,3,3,4,2,Being able to work from home matters
+R018,Programmes,Hybrid,Wave 1,4,4,4,4,1,Training opportunities are limited
+R019,Operations,On-site,Wave 1,4,3,4,4,3,More recognition for good work would help
+R020,Programmes,Remote,Wave 1,2,3,2,3,3,
+R021,People,On-site,Wave 1,4,3,4,4,4,Pay has not kept up with costs. Fairness in rota decisions matters
+R022,Policy,Hybrid,Wave 1,2,4,2,3,3,Training opportunities are limited
+R023,Policy,Hybrid,Wave 1,1,2,1,2,2,
+R024,People,Hybrid,Wave 1,5,4,5,4,4,
+R025,Policy,Hybrid,Wave 1,3,3,2,3,3,
+R026,People,On-site,Wave 1,4,4,3,4,2,I feel tired most mornings
+R027,Policy,Remote,Wave 1,5,5,5,5,4,Being able to work from home matters. The approval process is full of bureaucracy
+R028,Policy,Remote,Wave 1,4,4,4,4,3,Pay has not kept up with costs. More recognition for good work would help
+R029,Research,Hybrid,Wave 1,2,2,1,1,1,
+R030,Programmes,On-site,Wave 1,4,3,4,5,5,Training opportunities are limited
+R031,Operations,Remote,Wave 1,5,5,5,3,4,Supervisor support has improved. Workload has been heavy this quarter
+R032,Programmes,On-site,Wave 1,5,5,5,4,4,
+R033,Research,Remote,Wave 1,1,1,2,1,2,
+R034,People,On-site,Wave 1,4,3,3,5,2,
+R035,Operations,Remote,Wave 1,4,5,3,4,3,
+R036,Programmes,Remote,Wave 1,3,2,2,4,4,Supervisor support has improved. Stress builds up by Friday
+R037,Operations,Remote,Wave 1,3,4,3,4,3,Pay has not kept up with costs
+R038,Research,Hybrid,Wave 1,3,2,4,3,2,Colleagues look out for each other
+R039,Research,Hybrid,Wave 1,4,4,4,4,3,Admin and paperwork take too long
+R040,Operations,On-site,Wave 1,2,3,3,4,4,Our software is slow and clunky. Sleep has been poor lately
+R041,People,Remote,Wave 1,4,3,4,5,4,Workload has been heavy this quarter
+R042,Programmes,On-site,Wave 1,4,4,4,4,3,Hybrid working gives me control over my week
+R043,People,Hybrid,Wave 1,5,5,3,5,3,Being able to work from home matters
+R044,Research,Hybrid,Wave 1,2,4,3,4,2,The approval process is full of bureaucracy
+R045,Policy,Remote,Wave 1,3,4,2,3,4,Training opportunities are limited
+R046,People,Remote,Wave 1,4,3,3,3,3,We feel understaffed on busy weeks. The approval process is full of bureaucracy
+R047,Research,Hybrid,Wave 1,3,2,1,2,3,Too much work and constant deadline pressure
+R048,Policy,On-site,Wave 1,0,2,1,0,2,We feel understaffed on busy weeks
+R049,Programmes,On-site,Wave 1,4,4,3,4,4,Job security worries me on a fixed contract
+R050,Research,On-site,Wave 1,1,2,2,1,3,Colleagues look out for each other
+R051,Policy,On-site,Wave 1,4,2,2,2,3,Pay has not kept up with costs
+R052,Programmes,On-site,Wave 1,3,2,4,2,2,The approval process is full of bureaucracy
+R053,Research,Remote,Wave 1,4,3,3,2,3,
+R054,People,Remote,Wave 1,2,1,2,3,2,Admin and paperwork take too long. Too much work and constant deadline pressure
+R055,Operations,Hybrid,Wave 1,2,1,3,2,1,Fairness in rota decisions matters
+R056,Programmes,Hybrid,Wave 1,3,4,3,3,2,
+R057,People,Remote,Wave 1,2,3,3,2,2,I feel valued by my team lead
+R058,People,Remote,Wave 1,5,3,3,2,3,Fairness in rota decisions matters
+R059,Policy,On-site,Wave 1,4,3,4,3,5,
+R060,Policy,Remote,Wave 1,2,2,5,3,4,Our software is slow and clunky
+R061,Research,Remote,Wave 1,4,2,2,2,3,My manager checks in regularly. I want clearer career progression
+R062,Operations,Remote,Wave 1,4,4,4,3,4,I want clearer career progression. Hybrid working gives me control over my week
+R063,Operations,Remote,Wave 1,2,3,3,2,2,I feel tired most mornings
+R064,Policy,Hybrid,Wave 1,3,2,2,3,1,
+R065,Programmes,On-site,Wave 1,4,3,5,4,3,Being able to work from home matters. Workload has been heavy this quarter
+R066,Policy,On-site,Wave 1,3,4,5,3,5,
+R067,Programmes,On-site,Wave 1,4,4,4,4,4,Too much work and constant deadline pressure
+R068,Operations,Remote,Wave 1,5,5,5,5,5,Too much work and constant deadline pressure
+R069,People,Remote,Wave 1,3,2,3,3,2,I feel tired most mornings
+R070,People,Hybrid,Wave 1,4,5,4,3,3,Sleep has been poor lately. Supervisor support has improved
+R071,Programmes,Hybrid,Wave 1,4,4,4,4,4,Flexible hours help a lot
+R072,Operations,Remote,Wave 1,3,2,3,4,2,Supervisor support has improved. Learning time is hard to protect
+R073,Operations,Hybrid,Wave 1,3,3,4,4,3,
+R074,People,On-site,Wave 1,1,2,3,1,3,My manager checks in regularly
+R075,Policy,Remote,Wave 1,3,3,4,3,3,Sleep has been poor lately
+R076,Programmes,On-site,Wave 1,5,4,4,5,4,I sometimes feel isolated working alone
+R077,Research,Remote,Wave 1,4,2,3,2,3,Supervisor support has improved
+R078,Programmes,On-site,Wave 1,3,5,5,4,5,Flexible hours help a lot. I feel tired most mornings
+R079,Research,Remote,Wave 1,3,3,3,3,4,Workload has been heavy this quarter
+R080,Policy,Remote,Wave 1,3,4,4,4,4,
+R081,Research,Hybrid,Wave 1,2,1,3,2,3,Being able to work from home matters
+R082,Programmes,Remote,Wave 1,3,2,2,2,2,Supervisor support has improved
+R083,Programmes,On-site,Wave 1,3,2,3,2,2,Learning time is hard to protect
+R084,Research,Hybrid,Wave 1,4,2,3,4,3,Sleep has been poor lately. My manager checks in regularly
+R085,People,Hybrid,Wave 1,3,3,4,3,3,Too much work and constant deadline pressure
+R086,Programmes,Remote,Wave 1,1,3,3,0,2,Flexible hours help a lot
+R087,People,Remote,Wave 1,2,2,2,3,2,Workload has been heavy this quarter
+R088,People,Hybrid,Wave 1,2,2,2,3,0,We feel understaffed on busy weeks. Supervisor support has improved
+R089,Policy,Remote,Wave 1,5,3,3,4,5,I feel tired most mornings
+R090,People,Hybrid,Wave 1,4,2,3,4,3,
+R091,Policy,Remote,Wave 1,2,3,3,2,2,My manager checks in regularly
+R092,People,On-site,Wave 1,2,3,3,2,4,
+R093,People,On-site,Wave 1,4,3,2,3,3,Too much work and constant deadline pressure
+R094,Programmes,On-site,Wave 1,4,3,4,4,4,Good team spirit in our group
+R095,Research,On-site,Wave 1,3,3,4,4,5,Sleep has been poor lately. Workload has been heavy this quarter
+R096,People,Hybrid,Wave 1,2,1,1,2,1,Training opportunities are limited. We feel understaffed on busy weeks
+R097,Research,On-site,Wave 1,4,4,3,4,3,The approval process is full of bureaucracy
+R098,Programmes,Remote,Wave 1,5,4,5,5,4,My manager checks in regularly. I want clearer career progression
+R099,Operations,Remote,Wave 1,2,3,3,2,3,We feel understaffed on busy weeks
+R100,People,Remote,Wave 1,3,2,2,2,2,
+R101,Programmes,Remote,Wave 1,3,3,2,3,3,
+R102,Operations,Remote,Wave 1,3,2,4,2,2,
+R103,Programmes,Hybrid,Wave 1,1,0,2,2,2,I sometimes feel isolated working alone
+R104,People,Remote,Wave 1,2,4,3,3,4,
+R105,Policy,Remote,Wave 1,4,5,5,4,5,
+R106,Operations,Hybrid,Wave 1,4,3,4,5,3,Training opportunities are limited
+R107,Research,On-site,Wave 1,4,1,4,2,3,Colleagues look out for each other
+R108,Research,Remote,Wave 1,4,4,3,3,3,Workload has been heavy this quarter. The approval process is full of bureaucracy
+R109,Programmes,Remote,Wave 1,2,1,2,2,3,Pay has not kept up with costs
+R110,Policy,On-site,Wave 1,4,4,4,3,2,Our software is slow and clunky
+R111,Research,Hybrid,Wave 1,2,4,5,5,5,
+R112,Operations,Hybrid,Wave 1,3,3,4,4,3,
+R113,Programmes,Remote,Wave 1,1,0,2,0,0,I feel valued by my team lead
+R114,Operations,On-site,Wave 1,4,5,4,3,4,
+R115,People,Remote,Wave 1,2,3,3,4,3,Sleep has been poor lately. We feel understaffed on busy weeks
+R116,Policy,Hybrid,Wave 1,4,4,4,4,4,Fairness in rota decisions matters. Pay has not kept up with costs
+R117,Policy,On-site,Wave 1,4,3,3,4,4,My manager checks in regularly. We feel understaffed on busy weeks
+R118,People,Remote,Wave 1,2,2,2,2,2,Our software is slow and clunky
+R119,Policy,On-site,Wave 1,4,5,5,4,5,
+R120,Programmes,Remote,Wave 1,4,3,4,3,3,Being able to work from home matters
+R121,Programmes,On-site,Wave 2,0,0,2,0,0,
+R122,Operations,On-site,Wave 2,2,5,3,4,2,
+R123,Operations,On-site,Wave 2,3,3,4,3,2,
+R124,Operations,Hybrid,Wave 2,5,5,4,5,4,
+R125,Research,On-site,Wave 2,3,3,4,4,2,Being able to work from home matters
+R126,Research,On-site,Wave 2,2,3,4,4,2,Too much work and constant deadline pressure. My manager checks in regularly
+R127,Policy,On-site,Wave 2,3,4,4,4,4,
+R128,Research,On-site,Wave 2,3,3,2,1,2,I feel valued by my team lead
+R129,Programmes,Remote,Wave 2,3,1,3,1,2,
+R130,Policy,Hybrid,Wave 2,3,5,4,4,3,Admin and paperwork take too long
+R131,Operations,Remote,Wave 2,5,4,5,5,5,Workload has been heavy this quarter. Our software is slow and clunky
+R132,Operations,Remote,Wave 2,2,2,0,1,2,Job security worries me on a fixed contract. Workload has been heavy this quarter
+R133,Operations,Remote,Wave 2,1,1,1,2,3,Hybrid working gives me control over my week
+R134,Research,Hybrid,Wave 2,3,1,4,1,4,
+R135,Programmes,Hybrid,Wave 2,3,4,4,2,3,
+R136,Programmes,Hybrid,Wave 2,4,5,4,4,5,Too much work and constant deadline pressure
+R137,Research,Hybrid,Wave 2,1,2,3,2,1,Pay has not kept up with costs. Flexible hours help a lot
+R138,Research,Hybrid,Wave 2,4,4,4,4,4,Job security worries me on a fixed contract
+R139,People,Remote,Wave 2,3,3,3,3,3,
+R140,Programmes,Remote,Wave 2,3,2,2,2,3,
+R141,Policy,On-site,Wave 2,1,2,1,0,1,My manager checks in regularly. Job security worries me on a fixed contract
+R142,Programmes,On-site,Wave 2,3,4,4,4,4,Too much work and constant deadline pressure. The approval process is full of bureaucracy
+R143,People,On-site,Wave 2,2,2,3,2,3,Flexible hours help a lot
+R144,Research,Remote,Wave 2,1,2,2,2,2,I sometimes feel isolated working alone. The approval process is full of bureaucracy
+R145,Policy,Hybrid,Wave 2,3,2,2,2,4,
+R146,People,On-site,Wave 2,4,2,4,3,4,Flexible hours help a lot
+R147,Policy,On-site,Wave 2,4,4,4,5,3,Hybrid working gives me control over my week
+R148,Policy,Hybrid,Wave 2,4,4,4,3,4,Workload has been heavy this quarter. Sleep has been poor lately
+R149,Policy,On-site,Wave 2,3,3,3,3,4,My manager checks in regularly. Pay has not kept up with costs
+R150,Research,Hybrid,Wave 2,5,4,4,5,5,Supervisor support has improved
+R151,Programmes,On-site,Wave 2,5,3,4,5,4,
+R152,Policy,Remote,Wave 2,3,3,3,3,2,Stress builds up by Friday. Good team spirit in our group
+R153,People,Hybrid,Wave 2,3,2,1,2,3,
+R154,Policy,Remote,Wave 2,5,4,3,3,3,
+R155,Policy,On-site,Wave 2,4,3,3,3,4,Pay has not kept up with costs. I want clearer career progression
+R156,Operations,Hybrid,Wave 2,3,2,4,4,3,Being able to work from home matters
+R157,Programmes,On-site,Wave 2,3,4,4,3,3,
+R158,Policy,Hybrid,Wave 2,4,3,3,2,4,Flexible hours help a lot
+R159,Research,Hybrid,Wave 2,3,2,3,2,3,
+R160,Research,Hybrid,Wave 2,2,2,3,0,1,Learning time is hard to protect
+R161,Research,Hybrid,Wave 2,3,2,3,4,3,
+R162,Research,Remote,Wave 2,3,2,3,1,3,Admin and paperwork take too long. Hybrid working gives me control over my week
+R163,Programmes,Hybrid,Wave 2,2,3,2,3,3,Workload has been heavy this quarter
+R164,Programmes,Remote,Wave 2,2,4,4,2,3,Colleagues look out for each other
+R165,Research,Hybrid,Wave 2,1,1,1,1,4,
+R166,People,Remote,Wave 2,2,1,1,2,2,Stress builds up by Friday
+R167,People,On-site,Wave 2,3,2,3,2,1,Our software is slow and clunky
+R168,Programmes,On-site,Wave 2,2,1,2,2,2,The approval process is full of bureaucracy
+R169,Research,On-site,Wave 2,4,2,4,2,4,Flexible hours help a lot
+R170,Programmes,Hybrid,Wave 2,5,5,4,5,4,Pay has not kept up with costs
+R171,Research,Hybrid,Wave 2,3,1,3,2,2,
+R172,Programmes,Hybrid,Wave 2,3,2,3,4,1,
+R173,Policy,Hybrid,Wave 2,3,3,3,4,2,I sometimes feel isolated working alone
+R174,Programmes,Hybrid,Wave 2,0,1,2,2,0,Training opportunities are limited
+R175,Policy,Hybrid,Wave 2,2,2,3,3,3,The approval process is full of bureaucracy. Stress builds up by Friday
+R176,Programmes,Hybrid,Wave 2,4,4,4,4,4,Training opportunities are limited
+R177,Programmes,Hybrid,Wave 2,1,1,1,2,2,Supervisor support has improved
+R178,Policy,Hybrid,Wave 2,3,2,4,4,3,Sleep has been poor lately. Workload has been heavy this quarter
+R179,Programmes,Remote,Wave 2,2,3,2,3,2,Too much work and constant deadline pressure
+R180,Programmes,Hybrid,Wave 2,3,2,3,4,2,
+R181,Programmes,Hybrid,Wave 2,3,3,3,4,3,
+R182,Operations,Remote,Wave 2,4,3,4,3,3,Training opportunities are limited
+R183,People,Remote,Wave 2,4,4,5,4,5,
+R184,People,Remote,Wave 2,4,4,4,3,4,Supervisor support has improved
+R185,People,Hybrid,Wave 2,4,5,3,3,4,We feel understaffed on busy weeks
+R186,Research,Hybrid,Wave 2,4,2,3,3,3,Flexible hours help a lot. I feel tired most mornings
+R187,Policy,On-site,Wave 2,3,2,4,3,3,Job security worries me on a fixed contract
+R188,Research,Hybrid,Wave 2,2,1,1,2,2,Being able to work from home matters. My manager checks in regularly
+R189,Programmes,On-site,Wave 2,2,2,2,1,4,
+R190,Research,Remote,Wave 2,3,5,4,4,4,Hybrid working gives me control over my week
+R191,Programmes,On-site,Wave 2,2,4,3,3,3,
+R192,Policy,On-site,Wave 2,3,3,4,2,2,Being able to work from home matters
+R193,Operations,Hybrid,Wave 2,3,3,3,3,2,Pay has not kept up with costs
+R194,Policy,Remote,Wave 2,2,3,4,3,4,
+R195,Research,Hybrid,Wave 2,5,4,5,5,5,My manager checks in regularly
+R196,Operations,Remote,Wave 2,3,3,4,4,3,Colleagues look out for each other
+R197,Policy,On-site,Wave 2,2,3,2,3,3,Flexible hours help a lot
+R198,Policy,On-site,Wave 2,4,4,4,3,4,Job security worries me on a fixed contract
+R199,Programmes,Remote,Wave 2,3,2,3,3,1,Being able to work from home matters
+R200,Operations,Hybrid,Wave 2,5,3,3,2,2,My manager checks in regularly. Learning time is hard to protect
+R201,Research,Remote,Wave 2,5,4,4,5,4,I feel tired most mornings
+R202,People,On-site,Wave 2,3,1,2,3,2,Our software is slow and clunky
+R203,Operations,Remote,Wave 2,4,3,4,4,4,
+R204,Programmes,Remote,Wave 2,1,2,2,1,1,
+R205,Policy,Hybrid,Wave 2,0,2,2,2,2,Too much work and constant deadline pressure. I want clearer career progression
+R206,Research,Remote,Wave 2,2,5,4,4,3,Training opportunities are limited
+R207,People,Hybrid,Wave 2,3,5,4,4,3,We feel understaffed on busy weeks
+R208,Programmes,Hybrid,Wave 2,3,3,3,3,3,Sleep has been poor lately
+R209,Policy,On-site,Wave 2,3,2,5,3,2,Stress builds up by Friday. Admin and paperwork take too long
+R210,Programmes,On-site,Wave 2,5,5,5,5,5,Sleep has been poor lately
+R211,Programmes,Hybrid,Wave 2,1,2,2,3,1,Training opportunities are limited. We feel understaffed on busy weeks
+R212,Research,Hybrid,Wave 2,3,3,3,4,3,I feel tired most mornings. Supervisor support has improved
+R213,Programmes,On-site,Wave 2,4,3,3,3,4,Too much work and constant deadline pressure
+R214,Programmes,Hybrid,Wave 2,5,5,5,4,3,
+R215,Programmes,Remote,Wave 2,3,4,3,2,3,Good team spirit in our group
+R216,Operations,On-site,Wave 2,3,4,2,3,2,Fairness in rota decisions matters
+R217,Research,On-site,Wave 2,3,2,2,2,3,Good team spirit in our group
+R218,Research,On-site,Wave 2,5,3,5,4,5,
+R219,Research,Remote,Wave 2,2,2,2,2,3,Stress builds up by Friday
+R220,Research,Hybrid,Wave 2,3,5,3,4,2,
+R221,Policy,On-site,Wave 2,2,2,3,3,3,Job security worries me on a fixed contract
+R222,Policy,Remote,Wave 2,3,2,2,2,3,
+R223,Research,Hybrid,Wave 2,1,0,2,1,0,Fairness in rota decisions matters
+R224,Programmes,Remote,Wave 2,3,2,3,3,3,Good team spirit in our group. Training opportunities are limited
+R225,Research,On-site,Wave 2,3,3,3,4,4,We feel understaffed on busy weeks. I feel valued by my team lead
+R226,Operations,On-site,Wave 2,4,5,5,4,4,I feel tired most mornings
+R227,Programmes,Remote,Wave 2,3,2,3,2,3,My manager checks in regularly
+R228,Programmes,Remote,Wave 2,5,4,4,4,5,Sleep has been poor lately
+R229,Programmes,Remote,Wave 2,2,3,2,2,1,
+R230,Programmes,On-site,Wave 2,2,3,3,2,4,Stress builds up by Friday
+R231,Policy,Hybrid,Wave 2,3,2,3,3,2,Supervisor support has improved
+R232,Policy,Hybrid,Wave 2,3,2,3,4,4,I feel tired most mornings. We feel understaffed on busy weeks
+R233,People,On-site,Wave 2,3,2,3,1,3,Workload has been heavy this quarter. Stress builds up by Friday
+R234,Operations,Remote,Wave 2,4,3,4,3,3,
+R235,Research,On-site,Wave 2,3,3,5,4,3,
+R236,Research,On-site,Wave 2,1,1,1,3,0,We feel understaffed on busy weeks. Flexible hours help a lot
+R237,Research,Remote,Wave 2,5,3,4,5,3,I feel valued by my team lead
+R238,Operations,Remote,Wave 2,5,3,5,5,2,Sleep has been poor lately. I want clearer career progression
+R239,Operations,Hybrid,Wave 2,5,5,5,5,4,
+R240,Operations,Hybrid,Wave 2,3,3,3,4,4,I want clearer career progression

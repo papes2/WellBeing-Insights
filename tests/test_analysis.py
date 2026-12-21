@@ -5,6 +5,7 @@ from wellbeing_insights.analysis import (
     load_survey,
     mean_ci95,
     summarise,
+    theme_summary,
     wave_trend,
 )
 
@@ -71,3 +72,40 @@ def test_wave_trend_requires_wave_column(tmp_path):
     df = load_survey(write(tmp_path, [row() for _ in range(6)]))
     with pytest.raises(ValueError):
         wave_trend(df)
+
+
+def test_theme_summary_multilabel_and_pct_of_commenters(tmp_path):
+    rows = (
+        [{**row(score=3), "comments": "Workload is heavy and I sleep badly"}
+         for _ in range(6)]
+        + [{**row(score=4), "comments": "My manager is supportive"}
+           for _ in range(6)]
+        + [{**row(score=4), "comments": ""} for _ in range(8)]  # non-commenters
+    )
+    out = theme_summary(load_survey(write(tmp_path, rows))).set_index("theme")
+    # 12 commenters; the first comment matches two themes (multi-label).
+    assert out.loc["Workload & pace", "respondents_mentioning"] == 6
+    assert out.loc["Workload & pace", "pct_of_commenters"] == 50.0
+    assert out.loc["Health, sleep & energy", "respondents_mentioning"] == 6
+    assert out.loc["Manager support", "mean_who5_scaled"] == 80.0
+    assert not out.index.str.contains("sleep badly").any()  # no verbatim text
+
+
+def test_theme_summary_suppresses_rare_themes(tmp_path):
+    rows = (
+        [{**row(), "comments": "Pay feels low"} for _ in range(2)]
+        + [{**row(), "comments": "Training would help"} for _ in range(6)]
+    )
+    out = theme_summary(load_survey(write(tmp_path, rows))).set_index("theme")
+    assert bool(out.loc["Pay & job security", "suppressed"]) is True
+    assert pd.isna(out.loc["Pay & job security", "pct_of_commenters"])
+    assert pd.isna(out.loc["Pay & job security", "mean_who5_scaled"])
+    assert bool(out.loc["Development & progression", "suppressed"]) is False
+
+
+def test_theme_summary_requires_comment_column_and_handles_blanks(tmp_path):
+    df = load_survey(write(tmp_path, [row() for _ in range(6)]))
+    with pytest.raises(ValueError):
+        theme_summary(df)
+    blank = load_survey(write(tmp_path, [{**row(), "comments": "  "} for _ in range(6)]))
+    assert theme_summary(blank).empty
