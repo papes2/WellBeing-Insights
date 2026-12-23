@@ -25,17 +25,27 @@ individual can be identified.
   keyword coding (multi-label), no verbatim comments shown, rare themes
   suppressed — a first-pass triage aid, not sentiment analysis
 - Self-contained HTML dashboard with charts, generated in one command
-- Tested core analysis (10 tests); a GitHub Actions workflow is included in
-  the repository files and takes effect once pushed with workflows permission
+- PDF leadership report (headline scores, breakdowns, trend, themes,
+  methods/limits/ethics page) with the same suppression rules
+- Explicit data-provenance labelling: pass `--data-label` and it is
+  printed in both outputs and the PDF metadata
+- Tested core analysis and reporting (17 tests); a GitHub Actions
+  workflow is included in the repository files and takes effect once pushed with workflows permission
 
 ## Quick start
 
 ```bash
 pip install -e .
-wellbeing-dashboard data/sample_survey.csv --output output/dashboard.html
+wellbeing-dashboard data/sample_survey.csv --output output/dashboard.html \
+    --pdf output/wellbeing-report.pdf \
+    --data-label "Synthetic demo data — not real survey responses"
 ```
 
-Then open `output/dashboard.html` in a browser.
+Then open `output/dashboard.html` in a browser, or share
+`output/wellbeing-report.pdf`. The `--pdf` and `--data-label` flags are
+optional; for a real survey, label it as such (for example
+`"Anonymised staff survey, 2026-Q1"`) so nobody mistakes demo output for
+findings, or vice versa.
 
 ## Data format
 
@@ -62,6 +72,8 @@ the output format only — it is not a finding about any real workforce.
 ## Ethics and privacy
 
 - Only anonymised data should ever be loaded; keep identifiers out of the CSV.
+- State the data's provenance with `--data-label` on every shared output.
+  A PDF generated without a label says so on its methods page.
 - Groups with fewer than 5 respondents are suppressed in every breakdown,
   including free-text themes; verbatim comments are never displayed.
 - WHO-5 is a wellbeing screen, not a clinical diagnosis. Results should
@@ -73,7 +85,7 @@ the output format only — it is not a finding about any real workforce.
 - [x] Trend comparison across survey waves
 - [x] Confidence intervals for group means
 - [x] Free-text theme summary (keyword-coded thematic triage)
-- [ ] Export to PDF for leadership reports
+- [x] Export to PDF for leadership reports
 
 ## About
 

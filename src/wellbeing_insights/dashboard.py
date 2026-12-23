@@ -10,6 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from .analysis import group_summary, load_survey, summarise, theme_summary, wave_trend
+from .report import build_pdf_report
 
 
 def _chart(df, path: Path) -> None:
@@ -54,7 +55,7 @@ def _table(frame) -> str:
     return frame.to_html(index=False, na_rep="suppressed (n<5)", border=0, classes="data")
 
 
-def build(input_csv: str, output_html: str) -> Path:
+def build(input_csv: str, output_html: str, data_label: str | None = None) -> Path:
     df = load_survey(input_csv)
     s = summarise(df)
     out = Path(output_html)
@@ -82,6 +83,9 @@ aid, not a sentiment analysis: keyword matching misses negation and themes
 expressed in other words. No verbatim comments are shown, and themes
 mentioned by fewer than 5 respondents are suppressed.</p>
 {_table(themes)}"""
+    label_banner = (
+        f'<p><strong>{html.escape(data_label)}</strong></p>' if data_label else ""
+    )
     body = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <title>Wellbeing Insights dashboard</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem;color:#1c2b2a}}
@@ -91,6 +95,7 @@ table.data th,table.data td{{padding:.45rem .6rem;border-bottom:1px solid #dde7e
 <body><h1>Staff Wellbeing Insights</h1>
 <p>Anonymised WHO-5 survey analysis. Scores below 50 are a screening flag for
 poor wellbeing, not a diagnosis. Groups with fewer than 5 respondents are suppressed.</p>
+{label_banner}
 <div class="cards">
 <div class="card"><b>{s['respondents']}</b>Respondents</div>
 <div class="card"><b>{s['mean_who5_scaled']}</b>Mean WHO-5 (0-100)<br><small>95% CI {s['mean_ci95_low']}–{s['mean_ci95_high']}</small></div>
@@ -107,12 +112,37 @@ poor wellbeing, not a diagnosis. Groups with fewer than 5 respondents are suppre
     return out
 
 
-def main() -> None:
-    p = argparse.ArgumentParser(description="Build a wellbeing dashboard")
+def main(argv: list[str] | None = None) -> None:
+    p = argparse.ArgumentParser(
+        description="Build a wellbeing dashboard, optionally with a PDF report"
+    )
     p.add_argument("input_csv")
     p.add_argument("--output", default="output/dashboard.html")
-    args = p.parse_args()
-    print(f"Dashboard written to {build(args.input_csv, args.output)}")
+    p.add_argument(
+        "--pdf",
+        metavar="PATH",
+        help="also write a PDF leadership report to PATH (must end in .pdf)",
+    )
+    p.add_argument(
+        "--data-label",
+        metavar="TEXT",
+        help="data-provenance label printed in both outputs, e.g. "
+        "'Synthetic demo data — not real survey responses'",
+    )
+    args = p.parse_args(argv)
+    if args.pdf and not args.pdf.lower().endswith(".pdf"):
+        p.error("--pdf path must end in .pdf")
+    if args.pdf:
+        # Build the PDF first so a bad report path fails before the
+        # dashboard is written.
+        report = build_pdf_report(
+            args.input_csv, args.pdf, data_label=args.data_label
+        )
+        print(f"PDF report written to {report}")
+    print(
+        f"Dashboard written to "
+        f"{build(args.input_csv, args.output, data_label=args.data_label)}"
+    )
 
 
 if __name__ == "__main__":
